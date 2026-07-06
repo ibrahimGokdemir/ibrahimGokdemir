@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sare | Kişisel Özgeçmiş / CV</title>
+    <style>
+        /* Modern Minimalist Renk Paleti ve Değişkenler */
+        :root {
+            --bg-color: #f4f6f9;
+            --container-bg: #ffffff;
+            --text-main: #2c3e50;
+            --text-muted: #7f8c8d;
+            --accent-color: #34495e;
+            --accent-light: #ebf5fb;
+            --border-color: #e2e8f0;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        /* Global Sıfırlama (Reset) */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* Konteyner Mimarisi */
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: var(--container-bg);
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Başlık / Header Bölümü */
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+
+        .header-content {
+            display: table;
+            width: 100%;
+        }
+
+        .header-title {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .header-title h1 {
+            font-size: 28pt;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+        }
+
+        .header-title p {
+            font-size: 13pt;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .header-contact {
+            display: table-cell;
+            vertical-align: middle;
+            text-align: right;
+            font-size: 10pt;
+            color: var(--text-main);
+        }
+
+        .header-contact a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .header-contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Bölüm (Section) Yapısı */
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            font-size: 14pt;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 12px;
+            margin-bottom: 20px;
+        }
+
+        /* Profil / Özet */
+        .profile-text {
+            font-size: 11pt;
+            color: var(--text-main);
+            text-align: justify;
+        }
+
+        /* Deneyim ve Eğitim Listeleri */
+        .timeline-item {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .timeline-header {
+            display: table;
+            width: 100%;
+            margin-bottom: 5px;
+        }
+
+        .timeline-title {
+            display: table-cell;
+            font-size: 12pt;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .timeline-company {
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        .timeline-date {
+            display: table-cell;
+            text-align: right;
+            font-size: 10pt;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        .timeline-content {
+            font-size: 10.5pt;
+            color: var(--text-main);
+            padding-left: 5px;
+        }
+
+        .timeline-content ul {
+            list-style-type: square;
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        .timeline-content li {
+            margin-bottom: 4px;
+        }
+
+        /* Yetkinlikler / Skills Grid Alternatifi (Table-cell veya Inline-block) */
+        .skills-container {
+            margin-top: 10px;
+        }
+
+        .skill-badge {
+            display: inline-block;
+            background-color: var(--accent-light);
+            color: var(--accent-color);
+            padding: 6px 12px;
+            font-size: 10pt;
+            font-weight: 600;
+            border-radius: 4px;
+            margin-right: 8px;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 9pt;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        
+        <!-- BAŞLIK / İLETİŞİM BİLGİLERİ -->
+        <header>
+            <div class="header-content">
+                <div class="header-title">
+                    <h1>Sare</h1>
+                    <p>Sistem Yönetimi ve Ağ Altyapı Uzmanı</p>
+                </div>
+                <div class="header-contact">
+                    <p>E-posta: <a href="mailto:ornek@email.com">ornek@email.com</a></p>
+                    <p>GitHub: <a href="https://github.com" target="_blank">github.com/kullanici_adi</a></p>
+                    <p>Konum: İstanbul, Türkiye</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- PROFİL / ÖZET -->
+        <section>
+            <h2>Profil</h2>
+            <p class="profile-text">
+                Kurumsal BT altyapıları, sanallaştırma mimarileri ve ağ güvenliği alanlarında derin teknik bilgiye sahip sistem uzmanı. Linux tabanlı dağıtımların çekirdek düzeyinde konfigürasyonu, hipervizör yönetimi (Proxmox VE), merkezi depolama çözümlerinin (OMV, Synology) entegrasyonu ve Fortigate firewall sistemleri ile uçtan uca ağ güvenliğinin sağlanması konularında yetkindir. Analitik düşünme yapısına sahip, sistem mantığını derinlemesine analiz eden ve optimize edilmiş çözümler üretmeye odaklanan bir profesyoneldir.
+            </p>
+        </section>
+
+        <!-- TEKNİK YETKİNLİKLER -->
+        <section>
+            <h2>Teknik Yetkinlikler</h2>
+            <div class="skills-container">
+                <span class="skill-badge">Linux (Arch Linux, CachyOS, Debian)</span>
+                <span class="skill-badge">Sanallaştırma (Proxmox VE, KVM)</span>
+                <span class="skill-badge">Ağ Güvenliği (Fortigate, FortiAnalyzer, MFA/FortiToken)</span>
+                <span class="skill-badge">Depolama Çözümleri (NFS, SMB, OpenMediaVault, Synology NAS)</span>
+                <span class="skill-badge">Web Altyapısı (Cloudflare Pages, Static Site Generation)</span>
+                <span class="skill-badge">Versiyon Kontrol (Git, GitHub)</span>
+            </div>
+        </section>
+
+        <!-- DENEYİM -->
+        <section>
+            <h2>Deneyim</h2>
+            
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div class="timeline-title">Kıdemli BT Altyapı ve Sistem Uzmanı - <span class="timeline-company">Kurumsal Teknoloji A.Ş.</span></div>
+                    <div class="timeline-date">2024 - Günümüz</div>
+                </div>
+                <div class="timeline-content">
+                    <p>Kurumsal BT altyapılarının tasarlanması, devreye alınması ve güvenliğinin optimize edilmesi süreçlerini yönetmek.</p>
+                    <ul>
+                        <li>Proxmox VE hipervizör mimarisi üzerinde cluster yapılarının kurulması ve yüksek kullanılabilirlik (HA) senaryolarının işletilmesi.</li>
+                        <li>OpenMediaVault ve Synology NAS sistemlerinin NFS/SMB protokolleri aracılığıyla sanallaştırma katmanına güvenli veri depoları (Storage Repository) olarak entegre edilmesi.</li>
+                        <li>Fortigate güvenlik duvarları üzerinden ağ segmentasyonu (VLAN), erişim kontrol listeleri (ACL) ve log analizi (FortiAnalyzer) süreçlerinin yürütülmesi.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div class="timeline-title">Sistem ve Ağ Yönetim Uzmanı - <span class="timeline-company">Global Sistem Çözümleri</span></div>
+                    <div class="timeline-date">2022 - 2024</div>
+                </div>
+                <div class="timeline-content">
+                    <p>Sunucu altyapılarının ve yerel ağ (LAN/WAN) topolojilerinin kesintisiz idame ettirilmesi.</p>
+                    <ul>
+                        <li>Windows Server Active Directory domain mimarisinin kurulması, Group Policy (GPO) süreçlerinin yönetilmesi.</li>
+                        <li>Kritik sistemler için FortiToken entegrasyonu ile iki aşamalı doğrulama (2FA) altyapısının devreye alınması.</li>
+                        <li>Linux tabanlı sunucuların performans optimizasyonlarının ve otomasyon scriptlerinin yazılması.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- EĞİTİM -->
+        <section>
+            <h2>Eğitim</h2>
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div class="timeline-title">Bilgisayar Mühendisliği (Lisans) - <span class="timeline-company">Örnek Üniversite</span></div>
+                    <div class="timeline-date">2017 - 2021</div>
+                </div>
+                <div class="timeline-content">
+                    <p>Ağ Teknolojileri ve Dağıtık Sistemler üzerine uzmanlaşma.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AYAK BİLGİSİ / FOOTER -->
+        <footer>
+            <p>© 2026 Sare. GitHub Pages ile barındırılmaktadır. Kodların tamamı açık kaynaklıdır.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
